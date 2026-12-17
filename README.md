@@ -56,3 +56,6 @@ analysis in SQL and Python.
 ## Files
 - bestsellers_clean.xlsx: cleaned data, pivot tables, notes, cleaning log
 - bestsellers_case_study.pptx / .pdf: presentation- charts/: exported charts
+
+## Visualizations
+![Price by Genre and Year](price_by_genre_year.png)
